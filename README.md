@@ -1,3 +1,3 @@
 # siri-s-demo
 This is my first Git Repository <br>
-Author - sirishabannoth
+Author - sirisha(siri's)
